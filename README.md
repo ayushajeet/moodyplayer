@@ -15,7 +15,7 @@ Moody Player is an intelligent full-stack music web application that recommends 
 🎧 Responsive Design – Works smoothly across desktop and mobile screens.
 
 ☁️ Media Hosting – Songs and thumbnails are securely hosted (e.g., via ImageKit or local storage).
-//model done credit(Parminder Pall Singh)
+//model done credit(Ayush Raj)
 🛠️ Tech Stack
 Layer	Technology
 Frontend	React.js, Tailwind CSS
